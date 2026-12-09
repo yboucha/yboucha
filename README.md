@@ -43,9 +43,9 @@
 
 ### Currently
 
-- Building **[PROJECT NAME]**: [one line on what it does]
+- Building a **distributed job queue** for Node.js: retries with backoff, delayed jobs, priorities, a dead-letter queue, and at-least-once delivery, with a live metrics dashboard
 - Studying: C internals, algorithms, distributed systems
 
 ### Open to
 
-Full-stack / software engineering internships and freelance work. Email is the fastest way to reach me.
+Full-stack / software engineering work and freelance projects. Email is the fastest way to reach me.

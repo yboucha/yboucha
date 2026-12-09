@@ -15,9 +15,17 @@
 
 ### Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,c,cpp,nodejs,express,react,tailwind,postgres,prisma,docker,git,linux&perline=13" alt="Tech stack">
-</p>
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,java,py,bash,html,css&perline=9" alt="Languages">
+
+**Backend & Data**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,redis&perline=9" alt="Backend and data">
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&perline=9" alt="Frontend">
+
+**Tools & DevOps**<br>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,nginx,postman&perline=9" alt="Tools and DevOps">
 
 ### Projects
 

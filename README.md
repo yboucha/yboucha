@@ -2,7 +2,7 @@
 
 <p align="center">
   Software engineer · 1337 / 42 Network · Morocco<br>
-  Full-stack web apps, plus algorithms and systems work in C/C++
+  Full-stack web apps, plus systems and algorithms work in C/C++
 </p>
 
 <p align="center">
@@ -27,27 +27,25 @@
 **Tools & DevOps**<br>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,nginx,postman&perline=9" alt="Tools and DevOps">
 
-### Projects
+### Featured projects
 
-| Project | What it is | Interesting part |
+| Project | What it is | Stack |
 |---|---|---|
-| [**DealerDesk**](https://github.com/yboucha/REPO) | Dealership CRM: leads, vehicles, analytics dashboard | Role-based access (admin/manager/sales), lead-flow Sankey chart, Dockerized with PostgreSQL |
-| [**Gomoku**](https://github.com/yboucha/REPO) | Five-in-a-row in C++ with an AI opponent | Minimax with alpha-beta pruning, capture rules, double-three detection, per-move time limit |
-| [**Pong**](https://github.com/yboucha/REPO) | Real-time multiplayer Pong as an SPA | WebSocket game state sync between players |
-| [**Hypertube**](https://github.com/yboucha/REPO) | Video streaming web app | Streaming pipeline, React front end |
+| [**DealerDesk**](https://github.com/yboucha/dealerdesk) | Car dealership management app: inventory, sales, customers, appointments. JWT auth with role-based access and transactional sale-to-inventory updates | JavaScript, React, Node.js, PostgreSQL |
+| [**ft_transcendence**](https://github.com/yboucha/transcendence_) | Final 42 Common Core project: full-stack, single-page Pong for the web | JavaScript |
+| [**webserv**](https://github.com/yboucha/webserv_) | HTTP/1.1 server from scratch in C++98: non-blocking I/O with `poll`, virtual hosting, CGI (Python/PHP), GET/POST/DELETE | C++ |
+| [**inception**](https://github.com/yboucha/inception_) | Dockerized WordPress, Nginx, MariaDB, Redis and FTP stack with custom Dockerfiles and docker-compose | Docker |
+| [**minishell**](https://github.com/yboucha/minishell_) | Bash-like shell: process management, pipes, redirections | C |
+| [**philosophers**](https://github.com/yboucha/philosophers) | Dining philosophers with threads and mutexes: deadlock and data-race prevention | C |
+| [**push_swap**](https://github.com/yboucha/push_swap) | Sorting with two stacks and a limited instruction set, optimized for operation count | C |
+| [**so_long**](https://github.com/yboucha/so_long) | 2D game with MiniLibX: map parsing, collisions, sprites | C |
+| [**cpp_modules**](https://github.com/yboucha/cpp_modules) | C++ modules 05-09: exceptions, casts, templates, STL containers and algorithms | C++ |
 
 ### Currently
 
-- Building **[PROJECT NAME]**: [one line, e.g. a distributed job queue with retries and a dead-letter queue]
+- Building **[PROJECT NAME]**: [one line on what it does]
 - Studying: C internals, algorithms, distributed systems
 
 ### Open to
 
-Full-stack / software engineering internships and freelance work. The fastest way to reach me is by email.
-
-<!-- Optional: keep only if you want it
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yboucha&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150" alt="Stats">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yboucha&theme=github-dark&hide_border=true" height="150" alt="Streak">
-</p>
--->
+Full-stack / software engineering internships and freelance work. Email is the fastest way to reach me.
